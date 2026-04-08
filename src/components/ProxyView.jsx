@@ -214,6 +214,14 @@ export default function ProxyView() {
                 <Send size={14} /> Forward
               </button>
               <button 
+                className="btn btn-primary" 
+                disabled={pendingRequests.length === 0} 
+                onClick={() => handleBulkAction('forward')}
+                style={{ padding: '0.3rem 0.8rem', fontSize: '0.8rem' }}
+              >
+                <Send size={14} /> Forward All
+              </button>
+              <button 
                 className="btn btn-danger" 
                 disabled={!selectedIntercept} 
                 onClick={() => handleInterceptAction('drop')}
